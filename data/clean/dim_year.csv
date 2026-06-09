@@ -1,0 +1,62 @@
+year_id,year_label,fiscal_year,quarter,is_ttm,is_half_year,sort_order
+1,2007,2007.0,,False,False,20070
+2,2008,2008.0,,False,False,20080
+3,2009,2009.0,,False,False,20090
+4,2010,2010.0,,False,False,20100
+5,2011,2011.0,,False,False,20110
+6,Sep 2011,2011.0,Q2,False,True,20112
+7,Mar 2011,2011.0,Q4,False,False,20114
+8,2012,2012.0,,False,False,20120
+9,Dec 2012,2012.0,Q3,False,False,20123
+10,Mar 2012,2012.0,Q4,False,False,20124
+11,2013,2013.0,,False,False,20130
+12,Jun 2013,2013.0,Q1,False,False,20131
+13,Dec 2013,2013.0,Q3,False,False,20133
+14,Mar 2013,2013.0,Q4,False,False,20134
+15,2014,2014.0,,False,False,20140
+16,Jun 2014,2014.0,Q1,False,False,20141
+17,Sep 2014,2014.0,Q2,False,True,20142
+18,Dec 2014,2014.0,Q3,False,False,20143
+19,Mar 2014,2014.0,Q4,False,False,20144
+20,2015,2015.0,,False,False,20150
+21,Jun 2015,2015.0,Q1,False,False,20151
+22,Sep 2015,2015.0,Q2,False,True,20152
+23,Dec 2015,2015.0,Q3,False,False,20153
+24,Mar 2015,2015.0,Q4,False,False,20154
+25,2016,2016.0,,False,False,20160
+26,Sep 2016,2016.0,Q2,False,True,20162
+27,Dec 2016,2016.0,Q3,False,False,20163
+28,Mar 2016,2016.0,Q4,False,False,20164
+29,2017,2017.0,,False,False,20170
+30,Sep 2017,2017.0,Q2,False,True,20172
+31,Dec 2017,2017.0,Q3,False,False,20173
+32,Mar 2017,2017.0,Q4,False,False,20174
+33,2018,2018.0,,False,False,20180
+34,Sep 2018,2018.0,Q2,False,True,20182
+35,Dec 2018,2018.0,Q3,False,False,20183
+36,Mar 2018,2018.0,Q4,False,False,20184
+37,2019,2019.0,,False,False,20190
+38,Sep 2019,2019.0,Q2,False,True,20192
+39,Dec 2019,2019.0,Q3,False,False,20193
+40,Mar 2019,2019.0,Q4,False,False,20194
+41,2020,2020.0,,False,False,20200
+42,Sep 2020,2020.0,Q2,False,True,20202
+43,Dec 2020,2020.0,Q3,False,False,20203
+44,Mar 2020,2020.0,Q4,False,False,20204
+45,2021,2021.0,,False,False,20210
+46,Sep 2021,2021.0,Q2,False,True,20212
+47,Dec 2021,2021.0,Q3,False,False,20213
+48,Mar 2021,2021.0,Q4,False,False,20214
+49,2022,2022.0,,False,False,20220
+50,Sep 2022,2022.0,Q2,False,True,20222
+51,Dec 2022,2022.0,Q3,False,False,20223
+52,Mar 2022,2022.0,Q4,False,False,20224
+53,2023,2023.0,,False,False,20230
+54,Sep 2023,2023.0,Q2,False,True,20232
+55,Dec 2023,2023.0,Q3,False,False,20233
+56,Mar 2023,2023.0,Q4,False,False,20234
+57,2024,2024.0,,False,False,20240
+58,2024.5,2024.0,,False,False,20240
+59,Sep 2024,2024.0,Q2,False,True,20242
+60,Mar 2024,2024.0,Q4,False,False,20244
+61,TTM,,,True,False,999999

@@ -1,0 +1,23 @@
+sector_id,sector_name,sector_code,description
+1,Auto,AUTO,Auto companies in the Nifty 100 universe
+2,Banking,BANKING,Banking companies in the Nifty 100 universe
+3,Capital Goods,CAPITAL_GOODS,Capital Goods companies in the Nifty 100 universe
+4,Cement,CEMENT,Cement companies in the Nifty 100 universe
+5,Chemicals,CHEMICALS,Chemicals companies in the Nifty 100 universe
+6,Consumer Goods,CONSUMER_GOODS,Consumer Goods companies in the Nifty 100 universe
+7,Consumer Internet,CONSUMER_INTERNET,Consumer Internet companies in the Nifty 100 universe
+8,Diversified,DIVERSIFIED,Diversified companies in the Nifty 100 universe
+9,Energy,ENERGY,Energy companies in the Nifty 100 universe
+10,Healthcare,HEALTHCARE,Healthcare companies in the Nifty 100 universe
+11,Holding Company,HOLDING_COMPANY,Holding Company companies in the Nifty 100 universe
+12,IT,IT,IT companies in the Nifty 100 universe
+13,Insurance,INSURANCE,Insurance companies in the Nifty 100 universe
+14,Metals,METALS,Metals companies in the Nifty 100 universe
+15,NBFC,NBFC,NBFC companies in the Nifty 100 universe
+16,Paint,PAINT,Paint companies in the Nifty 100 universe
+17,Ports,PORTS,Ports companies in the Nifty 100 universe
+18,Power,POWER,Power companies in the Nifty 100 universe
+19,Real Estate,REAL_ESTATE,Real Estate companies in the Nifty 100 universe
+20,Retail,RETAIL,Retail companies in the Nifty 100 universe
+21,Telecom,TELECOM,Telecom companies in the Nifty 100 universe
+22,Travel,TRAVEL,Travel companies in the Nifty 100 universe
